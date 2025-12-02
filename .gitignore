@@ -1,0 +1,26 @@
+# Entorno virtual
+venv/
+env/
+.venv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Base de datos local
+*.db
+*.sqlite
+
+# Variables de entorno
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+
+# Experimentos generados
+app/static/experimentos/*.png
