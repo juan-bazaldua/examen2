@@ -25,8 +25,11 @@ def create_app():
     db.init_app(app)
     migrate.init_app(app, db)
 
-    from . import models
+    # IMPORTAR MODELOS DENTRO DEL CONTEXTO
+    with app.app_context():
+        from . import models
 
     from .routes import bp as main_bp
     app.register_blueprint(main_bp)
+
     return app

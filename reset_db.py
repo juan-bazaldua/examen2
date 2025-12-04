@@ -1,3 +1,5 @@
+
+flask db init
 from app import create_app, db
 from app.models import (
     Docente, Materia, Grupo, DocenteMateria, 
